@@ -1,75 +1,67 @@
 # `Hello World !` <img src="https://raw.githubusercontent.com/zamorite/zamorite/master/wave.gif" width="30px">
 
-</br>
-
 ## `> whoami`
 
-I am Zamorite, an adopted son of God, who seeks to glorify His Father even through tech. 🙌🏽✨
+I am Zamorite (Samuel Ogunneye), an adopted son of God, who seeks to glorify His Father even through tech. 🙌🏽✨
+
+I'm a senior product engineer with 6+ years shipping mobile, web and backend products. I build Flutter and native mobile SDKs, and I build AI into products: LLM tool calling, MCP servers and speech-to-text for Yoruba and English.
+
+Based in Abeokuta, Nigeria (UTC+1). Open to senior mobile, product and forward deployed engineering roles: remote, on-site, or with relocation.
 
 ---
 
-</br>
+## `> ls projects --recent`
 
-## `> ls accounts --social`
+- **[Watchu Believe?](https://wb.skeuos.org)**: a mobile-first web app (PWA) that helps people check what they believe against the Bible, with a scheduling platform that pairs seekers with volunteers. Built and launched alone; visitors in 23 countries with no ad spend.
+- **[zamorite.com](https://zamorite.com)**: an MCP-first recruiting site. My AI agent signs in over OAuth, adds job postings, runs fit checks in which every verdict cites a stored fact about me, and publishes a tailored CV, cover letter and page for each role.
+- **VidPro**: turns a church's audio sermons into videos and shorts (React 19, Next.js 15). I tested speech-to-text options on real Yoruba and English sermon audio and chose Intron Voice for Yoruba.
+- **Kínwí**: speech-to-text for Yoruba and English (FastAPI, PyTorch, Hugging Face Transformers) that splits audio at pauses and aligns every word.
+- **[GHS Hymnal](https://hymns.skeuos.org)**: all 241 hymns of the Grace Hymns Supplement, searchable by title, lyrics or number.
 
-[![Website Badge](https://img.shields.io/badge/-zamorite.com-black?style=for-the-badge&logo=Google-Chrome&logoColor=white&link=https://zamorite.com)](https://zamorite.com)
-[![Stackoverflow Badge](https://img.shields.io/badge/-zamorite-575757?style=for-the-badge&logo=StackOverflow&logoColor=white&link=https://stackoverflow.com/users/story/9635809/)](https://stackoverflow.com/users/story/9635809/)
-[![Twitter Badge](https://img.shields.io/badge/-%5Fzamorite-1DA1F2?style=for-the-badge&logo=Twitter&logoColor=white&link=https://www.twitter.com/_zamorite/)](https://www.twitter.com/_zamorite/)
-[![Linkedin Badge](https://img.shields.io/badge/-zamorite-blue?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/zamorite/)](https://www.linkedin.com/in/zamorite/)
-[![Gmail Badge](https://img.shields.io/badge/-zamorite@gmail.com-d14836?style=for-the-badge&logo=Gmail&logoColor=white&link=mailto:zamorite@gmail.com)](mailto:zamorite@gmail.com)
+Before that, at **Lune** (fintech, Dubai), I built the native iOS (SwiftUI) and Android SDKs that UAE banks embedded in their own apps, and the Flutter app they came from.
+
+Most of this work lives in private repositories; I'm happy to walk through it.
 
 ---
-
-</br>
 
 ## `> ls tech-stack`
 
-<!-- flutter, dart -->
+<!-- mobile -->
+![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=for-the-badge&logo=flutter)
+![Dart](https://img.shields.io/badge/-Dart-0175C2?style=for-the-badge&logo=dart)
+![Swift](https://img.shields.io/badge/-Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/-SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white)
+![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 
-![flutter](https://img.shields.io/badge/-flutter-02569B?style=for-the-badge&logo=flutter)
-![dart](https://img.shields.io/badge/-dart-0175C2?style=for-the-badge&logo=dart)
+<!-- web -->
+![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=for-the-badge&logo=react)
+![Next.js](https://img.shields.io/badge/-Next.js-black?style=for-the-badge&logo=next.js)
+![Vue](https://img.shields.io/badge/-Vue-35495E?style=for-the-badge&logo=vue.js)
+![Nuxt](https://img.shields.io/badge/-Nuxt-00DC82?style=for-the-badge&logo=nuxt.js&logoColor=white)
+![Angular](https://img.shields.io/badge/-Angular-DD0031?style=for-the-badge&logo=angular)
 
-<!-- c++, c#, java, python, -->
+<!-- backend and data -->
+![Python](https://img.shields.io/badge/-Python-black?style=for-the-badge&logo=python)
+![Django](https://img.shields.io/badge/-Django-092E20?style=for-the-badge&logo=django)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-black?style=for-the-badge&logo=node.js)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/-Firebase-black?style=for-the-badge&logo=firebase)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-![c++](https://img.shields.io/badge/-c++-00599C?style=for-the-badge&logo=c)
-![c#](https://img.shields.io/badge/-cs-239120?style=for-the-badge&logo=c-sharp)
-![java](https://img.shields.io/badge/-java-007396?style=for-the-badge&logo=java)
-![python](https://img.shields.io/badge/-python-black?style=for-the-badge&logo=python)
-
-<!-- html, css, javascript, angular, typescript, nodejs bootstrap,php -->
-
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=for-the-badge&logo=javascript)
-![angular](https://img.shields.io/badge/-angular-DD0031?style=for-the-badge&logo=angular)
-![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=for-the-badge&logo=typescript)
-![Nodejs](https://img.shields.io/badge/-Nodejs-black?style=for-the-badge&logo=Node.js)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=for-the-badge&logo=bootstrap)
-![php](https://img.shields.io/badge/-php-black?style=for-the-badge&logo=php)
-
-<!-- firestore, firebase, sql-server, mysql,sqlite, oracle -->
-
-![firestore](https://img.shields.io/badge/-firestore-black?style=for-the-badge&logo=firebase)
-![sql server](https://img.shields.io/badge/-sql%20server-CC2927?style=for-the-badge&logo=microsoft-sql-server)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logoColor=white&logo=mysql)
-![sqlite](https://img.shields.io/badge/-sqlite-003B57?style=for-the-badge&logo=sqlite)
-![oracle](https://img.shields.io/badge/oracle-F80000?style=for-the-badge&logo=oracle)
-
-<!-- git, github, bitbucket -->
-
-![Git](https://img.shields.io/badge/-Git-black?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github)
-![BitBucket](https://img.shields.io/badge/-BitBucket-darkblue?style=for-the-badge&logo=bitbucket)
+<!-- ai -->
+![Claude API](https://img.shields.io/badge/-Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/-MCP-black?style=for-the-badge)
+![Speech to text](https://img.shields.io/badge/-Speech--to--text-6E40C9?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
 ---
 
-</br>
+## `> ls accounts --social`
 
-## `> git stats show --gui`
-
-![Github Stats](https://github-readme-stats.vercel.app/api?username=zamorite&count_private=true&hide_title=true&show_icons=true&include_all_commits=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zamorite&hide=TeX&layout=compact)
-
-<!-- ## ```> git visitors --count```
-
-![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=zamorite.zamorite) -->
+[![Website Badge](https://img.shields.io/badge/-zamorite.com-black?style=for-the-badge&logo=Google-Chrome&logoColor=white)](https://zamorite.com)
+[![Linkedin Badge](https://img.shields.io/badge/-zamorite-blue?style=for-the-badge&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/zamorite/)
+[![X Badge](https://img.shields.io/badge/-%5Fzamorite-black?style=for-the-badge&logo=x&logoColor=white)](https://x.com/_zamorite)
+[![Stackoverflow Badge](https://img.shields.io/badge/-zamorite-575757?style=for-the-badge&logo=StackOverflow&logoColor=white)](https://stackoverflow.com/users/story/9635809/)
+[![Gmail Badge](https://img.shields.io/badge/-zamorite@gmail.com-d14836?style=for-the-badge&logo=Gmail&logoColor=white)](mailto:zamorite@gmail.com)
