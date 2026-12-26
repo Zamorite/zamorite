@@ -12,8 +12,8 @@ Based in Abeokuta, Nigeria (UTC+1). Open to senior mobile, product and forward d
 
 ## `> ls projects --recent`
 
-- **[Watchu Believe?](https://wb.skeuos.org)**: a mobile-first web app (PWA) that helps people check what they believe against the Bible, with a scheduling platform that pairs seekers with volunteers. Built and launched alone; visitors in 23 countries with no ad spend.
-- **[zamorite.com](https://zamorite.com)**: an MCP-first recruiting site. My AI agent signs in over OAuth, adds job postings, runs fit checks in which every verdict cites a stored fact about me, and publishes a tailored CV, cover letter and page for each role.
+- **[Watchu Believe?](https://wb.skeuos.org)**: a mobile-first web app that invites people to slow down and examine what they believe, to see whether it lines up with the truth as revealed in the Bible. It has reached people in 23 countries with no ad spend.
+- **[zamorite.com](https://zamorite.com)**: my portfolio, tailored to each role. My AI agent keeps it current over MCP and, for each job, builds a page, CV and cover letter that walk recruiters through the experience that fits what they need.
 - **VidPro**: turns a church's audio sermons into videos and shorts (React 19, Next.js 15). I tested speech-to-text options on real Yoruba and English sermon audio and chose Intron Voice for Yoruba.
 - **Kínwí**: speech-to-text for Yoruba and English (FastAPI, PyTorch, Hugging Face Transformers) that splits audio at pauses and aligns every word.
 - **[GHS Hymnal](https://hymns.skeuos.org)**: all 241 hymns of the Grace Hymns Supplement, searchable by title, lyrics or number.
